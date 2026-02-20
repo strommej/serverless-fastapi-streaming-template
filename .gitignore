@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+cdk.out/
+node_modules/
+.cdk.staging/
+*.egg-info/
+dist/
+.pytest_cache/
+.env
